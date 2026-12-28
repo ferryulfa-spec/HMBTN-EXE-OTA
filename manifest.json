@@ -1,0 +1,35 @@
+{
+  "repo": "ferryulfa-spec/HMBTN-EXE-OTA",
+  "version": "1.0.0",
+  "tag": "v1.0.0",
+  "notes": "Rilis perdana HMBTN M3 ReFarmed (8 MB RAM + Vulkan + HD Portraits)",
+  "components": {
+    "exe": {
+      "version": "1.0.0",
+      "kind": "zip",
+      "file": "HarvestMoonBTN-M3-exe.zip",
+      "target": ".",
+      "size": 9634613,
+      "sha256": "64c73174e47bfac485ccf6babcd1670db6658a0a3ec904e2bf8daa9a48122808",
+      "url": "https://github.com/ferryulfa-spec/HMBTN-EXE-OTA/releases/download/v1.0.0/HarvestMoonBTN-M3-exe.zip"
+    },
+    "data": {
+      "version": "1.0.0",
+      "kind": "file",
+      "file": "HarvestMoonBTN.pak",
+      "target": ".",
+      "size": 59014145,
+      "sha256": "2773a48d6a6a7b1d62aac9317bb30052cee53ba1354198f314e1502a05604010",
+      "url": "https://github.com/ferryulfa-spec/HMBTN-EXE-OTA/releases/download/v1.0.0/HarvestMoonBTN.pak"
+    },
+    "portraits": {
+      "version": "1.0.0",
+      "kind": "zip",
+      "file": "portraits.zip",
+      "target": "textures/portraits",
+      "size": 23108248,
+      "sha256": "4537df4ac55fd88ba39ee96d83b550ecaee037a3a7d6cf24d898b028406cf4c2",
+      "url": "https://github.com/ferryulfa-spec/HMBTN-EXE-OTA/releases/download/v1.0.0/portraits.zip"
+    }
+  }
+}
