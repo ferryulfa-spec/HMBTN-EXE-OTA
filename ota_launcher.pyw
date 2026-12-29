@@ -38,7 +38,6 @@ M3_SAFE_DEFAULTS = {
     'fastcard': '0',
     'quickui': '0',
     'skipscenes': '0',
-    'textspeed': '1',
 }
 
 
@@ -224,6 +223,12 @@ class M3Launcher:
         ws = c.get('widescreen', '16:9')
         self.v_widescreen = tk.StringVar(value=ws if ws in ('16:9', '16:10', '21:9') else 'off')
         self.v_crt = tk.StringVar(value=c.get('crt', '0'))
+        self.v_textspeed = tk.StringVar(value=c.get('textspeed', '1'))
+        try:
+            vol_init = max(0, min(100, int(c.get('volume', '100'))))
+        except ValueError:
+            vol_init = 100
+        self.v_volume = tk.IntVar(value=vol_init)
         self.v_vsync = tk.BooleanVar(value=c.get('vsync', '1') != '0')
         self.v_fullscreen = tk.BooleanVar(value=c.get('fullscreen', '0') == '1')
         self.v_pgxp = tk.BooleanVar(value=c.get('pgxp', '1') != '0')
@@ -390,6 +395,16 @@ class M3Launcher:
         tk.Label(g, text='CRT Filter (0=Off, 1=Scanlines, 2=CRT)', bg=CARD, fg=FG, font=('Segoe UI', 9)).grid(row=3, column=0, sticky='w', pady=4)
         ttk.Combobox(g, textvariable=self.v_crt, values=['0', '1', '2'], state='readonly', width=14).grid(row=3, column=1, sticky='w', padx=12)
 
+        tk.Label(g, text='Kecepatan Dialog (1=Asli, 3=Cepat, 8=Instan)', bg=CARD, fg=FG, font=('Segoe UI', 9)).grid(row=4, column=0, sticky='w', pady=4)
+        ttk.Combobox(g, textvariable=self.v_textspeed, values=['1', '2', '3', '8'], state='readonly', width=14).grid(row=4, column=1, sticky='w', padx=12)
+
+        tk.Label(g, text='Volume Master (%)', bg=CARD, fg=FG, font=('Segoe UI', 9)).grid(row=5, column=0, sticky='w', pady=4)
+        tk.Scale(
+            g, from_=0, to=100, orient='horizontal', variable=self.v_volume,
+            bg=CARD, fg=FG, troughcolor=BG, highlightthickness=0, bd=0, length=150,
+            activebackground=AMBER, sliderrelief='flat'
+        ).grid(row=5, column=1, sticky='w', padx=12)
+
         c2 = self._card(p, 'PENINGKATAN 3D & TAMPILAN')
         self._chk(c2, 'VSync (disarankan aktif)', self.v_vsync)
         self._chk(c2, 'Mulai dalam mode Fullscreen (F11 / Alt+Enter di game)', self.v_fullscreen)
@@ -476,6 +491,8 @@ class M3Launcher:
             'widescreen': ws,
             'aspect43': '1' if ws == 'off' else '0',
             'crt': self.v_crt.get(),
+            'textspeed': self.v_textspeed.get(),
+            'volume': str(self.v_volume.get()),
             'vsync': '1' if self.v_vsync.get() else '0',
             'fullscreen': '1' if self.v_fullscreen.get() else '0',
             'pgxp': '1' if self.v_pgxp.get() else '0',
