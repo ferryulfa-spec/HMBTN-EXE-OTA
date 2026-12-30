@@ -1,26 +1,26 @@
 {
   "repo": "ferryulfa-spec/HMBTN-EXE-OTA",
-  "version": "1.0.3",
-  "tag": "v1.0.3",
-  "notes": "Update M3 mod build (v1.0.3)",
+  "version": "1.0.4",
+  "tag": "v1.0.4",
+  "notes": "Fix exe/pak version mismatch (802CF0D8 mod_m3)",
   "components": {
     "exe": {
-      "version": "1.0.3",
+      "version": "1.0.4",
       "kind": "zip",
       "file": "HarvestMoonBTN-M3-exe.zip",
       "target": ".",
-      "size": 9649433,
-      "sha256": "ad9256f2951dfd3f52a1f489b1fd2019c19839ca5fe4359c8be930d9dafc5ff4",
-      "url": "https://github.com/ferryulfa-spec/HMBTN-EXE-OTA/releases/download/v1.0.3/HarvestMoonBTN-M3-exe.zip"
+      "size": 9650039,
+      "sha256": "95588f6d766b76de26917599b2424f30e633f6ed15abd27af14d8f65926ae8bf",
+      "url": "https://github.com/ferryulfa-spec/HMBTN-EXE-OTA/releases/download/v1.0.4/HarvestMoonBTN-M3-exe.zip"
     },
     "data": {
-      "version": "1.0.3",
+      "version": "1.0.4",
       "kind": "file",
       "file": "HarvestMoonBTN.pak",
       "target": ".",
       "size": 72272948,
       "sha256": "712c985828404b7a3594059cd74db579a92dfa5fe492210b1ee96d07fb4cddc6",
-      "url": "https://github.com/ferryulfa-spec/HMBTN-EXE-OTA/releases/download/v1.0.3/HarvestMoonBTN.pak"
+      "url": "https://github.com/ferryulfa-spec/HMBTN-EXE-OTA/releases/download/v1.0.4/HarvestMoonBTN.pak"
     }
   }
 }
