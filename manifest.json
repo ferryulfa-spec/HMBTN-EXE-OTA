@@ -1,44 +1,26 @@
 {
   "repo": "ferryulfa-spec/HMBTN-EXE-OTA",
-  "version": "1.0.1",
-  "tag": "v1.0.1",
-  "notes": "Update v1.0.1: fix New Game & mod_m3 jump tables, Kecepatan Dialog M3, Volume Master, dan Font HD",
+  "version": "1.0.2",
+  "tag": "v1.0.2",
+  "notes": "Fix MOD.BIN missing from HarvestMoonBTN.pak (802CEF94 mod_m3 crash on load)",
   "components": {
     "exe": {
-      "version": "1.0.1",
+      "version": "1.0.2",
       "kind": "zip",
       "file": "HarvestMoonBTN-M3-exe.zip",
       "target": ".",
-      "size": 9649343,
-      "sha256": "9e0e4763f9f24adef0062387ce6028d4ff29915861bc5d9e842100e7c952d8e7",
-      "url": "https://github.com/ferryulfa-spec/HMBTN-EXE-OTA/releases/download/v1.0.1/HarvestMoonBTN-M3-exe.zip"
+      "size": 9649433,
+      "sha256": "7177eb31ecde6a8402ea41cd240dc5248daa3df5cbf3b67d03855d9df84e5506",
+      "url": "https://github.com/ferryulfa-spec/HMBTN-EXE-OTA/releases/download/v1.0.2/HarvestMoonBTN-M3-exe.zip"
     },
     "data": {
-      "version": "1.0.1",
+      "version": "1.0.2",
       "kind": "file",
       "file": "HarvestMoonBTN.pak",
       "target": ".",
-      "size": 59014161,
-      "sha256": "694dd97f98c706ea085274736bd8f862e199a65dcf25087dc1fa531ab65a7456",
-      "url": "https://github.com/ferryulfa-spec/HMBTN-EXE-OTA/releases/download/v1.0.1/HarvestMoonBTN.pak"
-    },
-    "textures": {
-      "version": "1.0.1",
-      "kind": "zip",
-      "file": "textures-custom.zip",
-      "target": "textures",
-      "size": 600989,
-      "sha256": "6bd3ba887785301005f56409706fb571c61afe316602fa5909872d0dd4688dbf",
-      "url": "https://github.com/ferryulfa-spec/HMBTN-EXE-OTA/releases/download/v1.0.1/textures-custom.zip"
-    },
-    "portraits": {
-      "version": "1.0.0",
-      "kind": "zip",
-      "file": "portraits.zip",
-      "target": "textures/portraits",
-      "size": 23108248,
-      "sha256": "4537df4ac55fd88ba39ee96d83b550ecaee037a3a7d6cf24d898b028406cf4c2",
-      "url": "https://github.com/ferryulfa-spec/HMBTN-EXE-OTA/releases/download/v1.0.0/portraits.zip"
+      "size": 72271617,
+      "sha256": "6a117cba953ec46abe0552b9cb10d1cd885a7652706549ccf5c8718c14f3da78",
+      "url": "https://github.com/ferryulfa-spec/HMBTN-EXE-OTA/releases/download/v1.0.2/HarvestMoonBTN.pak"
     }
   }
 }
